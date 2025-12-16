@@ -1,0 +1,167 @@
+.loan-table-container {
+  background: transparent;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+.loan-table {
+  width: 100%;
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.loan-table thead {
+  background: var(--gray-50);
+}
+
+.loan-table th {
+  text-align: left;
+  padding: 16px 20px;
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gray-600);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  border-bottom: 2px solid var(--gray-200);
+}
+
+.loan-table tbody tr {
+  border-bottom: 1px solid var(--gray-100);
+  transition: all 0.2s;
+}
+
+.loan-table tbody tr:hover {
+  background: var(--gray-50);
+  transform: scale(1.001);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+}
+
+.loan-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.loan-table td {
+  padding: 18px 20px;
+  font-size: 14px;
+  color: var(--gray-800);
+}
+
+.loan-name-cell {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.user-icon {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+  border: 2px solid var(--gray-200);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.user-icon svg {
+  width: 24px;
+  height: 24px;
+  color: var(--gray-400);
+  stroke-width: 2;
+}
+
+.loan-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.loan-applicant {
+  font-weight: 600;
+  color: var(--gray-900);
+  font-size: 15px;
+}
+
+.loan-meta {
+  font-size: 13px;
+  color: var(--gray-500);
+}
+
+.loan-income {
+  font-weight: 700;
+  color: var(--gray-900);
+  font-size: 15px;
+}
+
+/* Status Badges - Updated Colors */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  text-align: center;
+}
+
+.status-badge-success {
+  background: #d1fae5;
+  color: #065f46;
+  border: 1px solid #6ee7b7;
+}
+
+.status-badge-warning {
+  background: #fef3c7;
+  color: #92400e;
+  border: 1px solid #fcd34d;
+}
+
+.status-badge-danger {
+  background: #fee2e2;
+  color: #991b1b;
+  border: 1px solid #fca5a5;
+}
+
+.action-button {
+  padding: 8px 18px;
+  border: 2px solid var(--primary-color);
+  background: transparent;
+  border-radius: 8px;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  color: var(--primary-color);
+}
+
+.action-button:hover {
+  background: var(--primary-color);
+  color: white;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(99, 102, 241, 0.2);
+}
+
+.loan-table-loading,
+.loan-table-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 20px;
+  color: var(--gray-500);
+}
+
+.loan-table-loading {
+  gap: 20px;
+}
+
+.loan-table-loading p {
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.loan-table-empty p {
+  font-size: 15px;
+  font-weight: 500;
+}
